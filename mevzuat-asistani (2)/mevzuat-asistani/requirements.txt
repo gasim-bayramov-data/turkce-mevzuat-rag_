@@ -1,0 +1,11 @@
+sentence-transformers>=3.0   # embedding modeli ve CrossEncoder (reranker)
+faiss-cpu>=1.8               # yoksa arama numpy ile yapılır, sonuç aynı
+numpy
+openai>=1.30                 # DeepSeek de bu istemciyle çalışıyor
+pymupdf
+python-dotenv
+requests
+
+# sadece notebook'taki 3B harita için
+scikit-learn
+ipywidgets
